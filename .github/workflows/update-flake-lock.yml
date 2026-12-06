@@ -1,7 +1,5 @@
 name: Update Flake Lock
 on:
-  schedule:
-    - cron: "0 2 * * 1"  # Monday 2 AM UTC
   workflow_dispatch:
 
 permissions:

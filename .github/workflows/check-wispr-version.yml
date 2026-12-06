@@ -20,8 +20,6 @@ name: Check Wispr Flow Version
 # tag-driven workflows).
 
 on:
-  schedule:
-    - cron: "0 1 * * *"
   workflow_dispatch:
 
 permissions:

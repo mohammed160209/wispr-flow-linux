@@ -9,8 +9,6 @@ name: APT/DNF Repo Heartbeat
 # (before the publish layer is enabled), so this is a no-op until releases ship.
 
 on:
-  schedule:
-    - cron: '0 12 * * *'  # daily noon UTC
   workflow_dispatch:
 
 permissions:
