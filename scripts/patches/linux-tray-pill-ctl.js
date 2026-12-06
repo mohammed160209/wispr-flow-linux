@@ -723,7 +723,7 @@
 				},
 				{ type: "separator" },
 				{
-					label: "Custom Timer & Daily Schedule...",
+					label: "Custom Timer / Daily Schedule...",
 					click: () => openTimerDialog(),
 				},
 			];
@@ -743,7 +743,7 @@
 				},
 				{
 					[OUR_FLAG]: true,
-					label: "Status Pill Timer & Schedule",
+					label: "Status Pill Timer / Schedule",
 					submenu: timerSubmenu,
 				},
 				{ [OUR_FLAG]: true, type: "separator" },
