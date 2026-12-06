@@ -443,6 +443,10 @@ step3_patch_bundle() {
     auto "Running linux-meeting-recorder.sh on $target_bundle"
     bash "$SCRIPT_DIR/patches/linux-meeting-recorder.sh" "$target_bundle" \
       || die "linux-meeting-recorder.sh failed -- see its output above."
+    # Customize Linux tray menu (remove support links; add global Show/Hide Status Pill toggle & configurable timer/schedule).
+    auto "Running linux-tray-pill-ctl.sh on $target_bundle"
+    bash "$SCRIPT_DIR/patches/linux-tray-pill-ctl.sh" "$target_bundle" \
+      || die "linux-tray-pill-ctl.sh failed -- see its output above."
 
     # Renderer + preload patches live alongside the main bundle under .webpack/.
     local webpack_root="${target_bundle%/main/index.js}"
